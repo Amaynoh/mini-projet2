@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    height: 70px;
+    text-decoration: none;
+}
+nav img {
+width: 50px;
+height: 20px;
+border-radius: 5px;
+margin: 10px;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    cursor: pointer;
+    margin: 20px;
+    }
+     ul li a {
+        text-decoration: none;
+        color: black;
+      
+    
+        padding: 12px 25px;
+    }
+  #button{
+    border-radius: 5px;
+    background-color: rgba(128, 128, 216, 0.705);
+  }
+   #button{
+    border-radius: 5px;
+    background-color: rgba(128, 128, 216, 0.705);
+  }
+  .button :hover{
+    background-color: #e3f2fd;
+  }
+
+ .section{
+        display: flex;
+        align-items: center;
+        justify-content:space-between;
+        padding: 40px;
+        gap: 40px;
+        text-align: center;
+    }
+    .img img{
+       width: 300px;
+       height: 300px;
+        border-radius: 10px;
+    }
+   
+    .main{
+        width: 500px;
+        color: beige;
+    }
+    .main h1{
+        font-size: 28px;
+        margin-bottom: 15px;
+        color: black;
+    }
+    .main p {
+         font-size: 16px;
+         line-height: 1.6;
+         color: black;
+         margin-bottom: 25px;
+}
+    .main btn {
+         display: inline-block;
+         padding: 12px 25px;
+         background-color: blue;
+         color: blue;
+         text-decoration: none;
+         border-radius: 6px;
+}
+.btn:hover {
+  background-color: blue;
+}
+section {
+  max-width: 1900px;     
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+.a-propos {
+  background-color: #e3f2fd; 
+  color: #577096;            
+}
+.contact {
+  background-color: rgb(243, 243, 197);
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+ } 
+.contact h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+.contact li {
+  margin-bottom: 10px;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.contact a {
+  text-decoration: none;
+  font-weight: bold;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
